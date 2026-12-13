@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Газовая хроматография</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="shell">
+<div class="brand"><svg width="40" height="38" viewBox="0 0 42 38" fill="none" stroke="#6748ed" stroke-width="3.3" stroke-linecap="round"><path d="M2 32C8 32 6 16 10 16S12 32 16 32 17 4 21 4 22 32 26 32 28 12 32 12 33 32 40 32"/></svg>Газовая хроматография</div>
+<nav><button data-tab="sim" class="on"><i data-i="pulse"></i>Симулятор</button><button data-tab="theory"><i data-i="book"></i>Теория</button><button data-tab="quiz"><i data-i="cap"></i>Зачёт</button></nav>
+<button id="info" class="plain muted"><i data-i="info"></i>Учебная модель</button>
+</div></header>
+<main class="shell">
+<section id="sim">
+<div class="bench card">
+<div class="row lead"><div class="status" id="status">Готов к вводу</div>
+<button id="experiments" class="sub"><i data-i="flask"></i>Эксперименты<i data-i="down"></i></button></div>
+<div id="experiment"></div>
+<div id="apparatus"></div>
+<div class="playbar row">
+<button class="primary" id="start"><i data-i="play"></i>Ввести пробу</button>
+<button id="step" title="Следующий шаг" aria-label="Следующий шаг"><i data-i="step"></i></button>
+<button id="reset" title="Сбросить прогон" aria-label="Сбросить прогон"><i data-i="reset"></i></button>
+<div class="stretch"></div><i data-i="clock"></i><span id="timer">0:00</span>
+<select id="speed" aria-label="Скорость воспроизведения"><option>1×</option><option>2×</option><option>4×</option><option>0.5×</option></select>
+</div></div>
+<div class="chart card" id="chartCard">
+<div class="row"><h2>Хроматограмма</h2><div class="stretch"></div>
+<button class="plain" id="compare"><i data-i="layers"></i>Сравнить</button>
+<button class="plain" id="expand" title="На весь экран" aria-label="На весь экран"><i data-i="expand"></i></button></div>
+<div id="comparison"></div><div id="plot"></div>
+<div class="row legend" id="legend"></div><div id="changes" aria-live="polite"></div>
+</div>
+<aside class="card">
+<div class="row"><i data-i="tune"></i><h2>Параметры</h2><div class="stretch"></div><button id="defaults" class="plain purple" title="Вернуть исходные параметры">Сбросить</button></div>
+<div id="settings"></div><button id="explainJump" class="sub" hidden>К объяснению пиков ↑</button>
+</aside>
+</section>
+<section id="theory" hidden></section><section id="quiz" hidden></section>
+</main>
+<dialog id="modal"></dialog><dialog id="source"></dialog>
+<script type="module" src="app.js"></script>
+</body></html>
